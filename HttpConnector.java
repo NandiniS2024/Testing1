@@ -11,13 +11,6 @@ import java.util.Base64;
 
 import com.google.gson.Gson;
 
-/**
- *
- * @author Sangita Roy
- * @date Nov 26,2019
- *
- */
-
 public class HttpConnector {
 
 	private static final String USER_AGENT = "Mozilla/5.0";
